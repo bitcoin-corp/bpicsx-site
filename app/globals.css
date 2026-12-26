@@ -144,3 +144,6 @@ footer{border-top:1px solid #121317;padding:40px 0 56px;color:var(--dim);font-si
 .foot nav{display:flex;flex-wrap:wrap;gap:18px}
 .foot nav a{color:var(--muted);text-decoration:none}
 .foot nav a:hover{color:var(--ink)}
+
+/* A connected $name can be long: keep the phone header on one line. */
+@media(max-width:520px){[data-bwx-connect] .bwxc{max-width:130px}.nav-links a[href="/policy"]{display:none}}
