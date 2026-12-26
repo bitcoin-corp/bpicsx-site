@@ -54,6 +54,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/gallery">Gallery</Link>
             <Link href="/policy">Safety</Link>
             <a className="btn btn-gold hide-s" href={GET_WALLET_URL}>Get bWalletX</a>
+            {/* Filled in by /bwx-connect.js once the connector has loaded. */}
+            <span data-bwx-connect suppressHydrationWarning dangerouslySetInnerHTML={{ __html: '' }} />
           </nav>
         </header>
         <main>{children}</main>
@@ -67,6 +69,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <a href="https://bwalletx.com/b-family">Part of the bWalletX family</a>
           </nav>
         </footer>
+        <script src="/vendor/bwalletx-connect/bwalletx-connect-0.9.6.global.js" integrity="sha384-JrKn6rkN1OZdks1REhAFsoneBi8zSLiwgQm3P+s6CSuhhu5HPenFkKMbSnUS8FPU" defer />
+        <script src="/bwx-connect.js" defer />
       </body>
     </html>
   );

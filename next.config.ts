@@ -16,6 +16,12 @@ const nextConfig: NextConfig = {
         { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
         { key: 'X-Frame-Options', value: 'DENY' },
       ],
+    }, {
+      source: '/.well-known/bwalletx-theme.json',
+      headers: [
+        { key: 'Access-Control-Allow-Origin', value: '*' },
+        { key: 'Cache-Control', value: 'public, max-age=300' },
+      ],
     }];
   },
 };
