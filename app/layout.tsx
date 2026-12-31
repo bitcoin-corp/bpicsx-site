@@ -55,7 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/policy">Safety</Link>
             <a className="btn btn-gold hide-s" href={GET_WALLET_URL}>Get bWalletX</a>
             {/* Filled in by /bwx-connect.js once the connector has loaded. */}
-            <span data-bwx-connect suppressHydrationWarning dangerouslySetInnerHTML={{ __html: '' }} />
+            <span data-bwx-connect data-ways="" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: '' }} />
           </nav>
         </header>
         <main>{children}</main>
