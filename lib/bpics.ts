@@ -35,7 +35,7 @@ export interface PublicItem {
 
 /** Mirrors REPORT_REASONS in bit-sign src/lib/bpics.ts. */
 export const REPORT_REASONS = [
-  { value: 'child_safety', label: 'Child safety (hidden at once)' },
+  { value: 'child_safety', label: 'Child safety' },
   { value: 'nudity', label: 'Nudity or sexual content' },
   { value: 'violence', label: 'Violence' },
   { value: 'stolen', label: 'Stolen or not theirs' },

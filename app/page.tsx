@@ -16,22 +16,22 @@ export default function Home() {
         <div className="bh-in">
           <div>
             <h1 aria-label="bPicsX"><BigB /><span>PicsX</span></h1>
-            <p className="bh-line">Make a picture.<br />Keep it yours.</p>
+            <p className="bh-line">Your pictures.<br />Locked to you.</p>
             <p className="lede">
-              Ask for a picture or a greeting card, or mint your own photos. They&apos;re locked with your keys, and nothing
-              goes public unless you choose Reveal.
+              Mint your own photos and art from bWalletX, privately. They&apos;re locked with your keys, so nobody else can
+              open them, us included.
             </p>
             <div className="ctas">
-              <a className="btn btn-own" href={WALLET_BPICS_URL}>Make a picture</a>
+              <a className="btn btn-own" href={WALLET_BPICS_URL}>Mint a picture</a>
               <a className="btn btn-ghost" href="#how">How it works</a>
               <a className="btn btn-gold" href={GET_WALLET_URL}>Get bWalletX</a>
             </div>
-            <p className="hint">You make and pay for pictures inside bWalletX, which is free to get.</p>
+            <p className="hint">It all happens inside bWalletX, which is free to get.</p>
           </div>
           <div className="bh-art">
             <BigB className="bh-s" />
             <div className="pic">
-              <svg viewBox="0 0 392 300" role="img" aria-label="An example birthday card: a cake with three candles.">
+              <svg viewBox="0 0 392 300" role="img" aria-label="An example picture: a birthday cake with three candles.">
                 <rect width="392" height="300" fill="#FBD3E4" />
                 <circle cx="196" cy="128" r="104" fill="#FFF1F6" />
                 <rect y="238" width="392" height="62" fill="#EC4899" />
@@ -45,8 +45,8 @@ export default function Home() {
                 <path d="M98 180a12 12 0 0 1 12-12h172a12 12 0 0 1 12 12v10c-10 15-23 15-33 0c-10 17-22 17-32 0c-10 15-23 15-33 0c-10 17-22 17-32 0c-10 15-23 15-33 0c-10 17-23 17-33 0Z" fill="#F9A8D0" />
                 <rect x="76" y="228" width="240" height="14" rx="7" fill="#FFF" />
               </svg>
-              <p className="pic-t">Happy birthday, Mum <span>Example</span></p>
-              <dl><dt>Made for</dt><dd>One person</dd><dt>Who can see it</dt><dd>Only you, until you Reveal it</dd></dl>
+              <p className="pic-t">Mum’s birthday <span>Example</span></p>
+              <dl><dt>Locked with</dt><dd>Your keys</dd><dt>Who can see it</dt><dd>Only you</dd></dl>
             </div>
           </div>
         </div>
@@ -55,36 +55,22 @@ export default function Home() {
       <section id="how">
         <div className="wrap">
           <p className="kicker">How it works</p>
-          <h2>Yours first. <span className="gld">Public only if you say so.</span></h2>
-          <p className="sub">Everything happens inside your own wallet. This site is the shop window, not the studio.</p>
+          <h2>Yours first. <span className="gld">And only yours.</span></h2>
+          <p className="sub">Everything happens inside your own wallet. This site is the shop window.</p>
           <ol className="steps">
-            <li className="lead"><h3>Ask for a picture or a card</h3><p>Describe what you want: a portrait, a scene, a birthday or thank-you card. It&apos;s made for you with safety-filtered AI models, and every result is checked before you see it.</p></li>
-            <li><h3>Or mint your own photos</h3><p>Add your photos and art. They&apos;re scanned on upload, then minted on Bitcoin from your bWalletX, so you hold them.</p></li>
-            <li><h3>Private by default</h3><p>Your pictures are encrypted to your keys. Nobody else can open them, us included.</p></li>
-            <li><h3>Reveal when you want</h3><p>Choose Reveal to make a picture public. It&apos;s checked again, and only then can it appear in the gallery.</p></li>
-            <li><h3>Pay in bitcoin</h3><p>You pay from your own bWalletX. No card, no account, no subscription.</p></li>
+            <li className="lead"><h3>Add a picture</h3><p>Pick one of your own photos or pieces of art in bWalletX.</p></li>
+            <li><h3>Keep it private</h3><p>Choose private, and it&apos;s encrypted to your keys on your own device before it goes anywhere.</p></li>
+            <li><h3>Mint it on Bitcoin</h3><p>You see the cost before you sign. Then it&apos;s dated, and it&apos;s in your wallet.</p></li>
           </ol>
-          <p className="note"><b>We never publish for you.</b> A picture becomes public only when you choose Reveal and it passes review.</p>
-        </div>
-      </section>
-
-      <section id="what">
-        <div className="wrap">
-          <p className="kicker">What you can make</p>
-          <h2>Three things, one wallet.</h2>
-          <div className="pair">
-            <div className="me"><b>AI pictures</b><i>Made for you</i><p>Pictures made to your description, from filtered models only.</p></div>
-            <div><b>Greeting cards</b><i>Birthdays, thanks, any day</i><p>A card made for one person, sent from your wallet.</p></div>
-            <div><b>Your photos</b><i>Minted by you</i><p>Put your own photos and art on chain, encrypted until you choose otherwise.</p></div>
-          </div>
+          <p className="note"><b>There&apos;s no public gallery yet.</b> It opens when automatic safety scanning is switched on, and not before.</p>
         </div>
       </section>
 
       <section id="safety">
         <div className="wrap">
           <p className="kicker">Safety</p>
-          <h2>Checked before anything is seen.</h2>
-          <p className="sub">Uploads are scanned before they&apos;re encrypted. Generated pictures are checked before they can be revealed. Sexual content involving minors is never allowed, and anything can be reported.</p>
+          <h2>Sexual content involving anyone under 18 is never allowed.</h2>
+          <p className="sub">Automatic scanning isn&apos;t switched on yet, so this site shows no public pictures. If you see something wrong, tell us.</p>
           <div className="ctas" style={{ marginTop: 32 }}>
             <Link className="btn btn-ghost" href="/policy">Read the safety policy</Link>
             <Link className="btn btn-ghost" href="/report">Report a picture</Link>

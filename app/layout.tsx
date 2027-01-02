@@ -6,9 +6,9 @@ import './globals.css';
 const hf = Space_Grotesk({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-hf', display: 'swap' });
 const bf = IBM_Plex_Sans({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-bf', display: 'swap' });
 
-const title = 'bPicsX · Pictures made for you. Private by default.';
+const title = 'bPicsX · Your pictures. Locked to you.';
 const description =
-  'bPicsX: AI pictures and greeting cards made for you, and your own photos minted on Bitcoin. Encrypted to your keys, public only if you choose Reveal, paid in bitcoin from bWalletX.';
+  'bPicsX: mint your own photos and art on Bitcoin from bWalletX, privately. Encrypted to your keys, so nobody else can open them.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://bpicsx.com'),
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
   icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }, { url: '/icon-192.png', sizes: '192x192' }], apple: '/apple-touch-icon.png' },
   openGraph: {
     type: 'website', siteName: 'bPicsX', url: 'https://bpicsx.com/', title, description,
-    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'bPicsX: the gold b logo. Pictures and cards made for you. Private by default.' }],
+    images: [{ url: '/og-bpicsx-v2.png', width: 1200, height: 630, alt: 'bPicsX: your pictures, locked to you. A pink b with a picture of a birthday cake.' }],
   },
-  twitter: { card: 'summary_large_image', title, description, images: ['/og-image.jpg'] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/og-bpicsx-v2.png'] },
 };
 
 export const viewport: Viewport = { themeColor: '#000000', width: 'device-width', initialScale: 1 };

@@ -1,7 +1,7 @@
 {
   "name": "bPicsX",
   "short_name": "bPicsX",
-  "description": "AI pictures and greeting cards made for you, and your own photos minted on Bitcoin. Private by default, in your bWalletX.",
+  "description": "Your own photos and art, minted on Bitcoin and locked to your keys, in your bWalletX.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#000000",
