@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import Link from 'next/link';
 import { IBM_Plex_Sans, Space_Grotesk } from 'next/font/google';
-import { GET_WALLET_URL } from '@/lib/bpics';
 import './globals.css';
 
 const hf = Space_Grotesk({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-hf', display: 'swap' });
@@ -30,9 +29,8 @@ export const viewport: Viewport = { themeColor: '#000000', width: 'device-width'
 function Brand({ size = 22 }: { size?: number }) {
   return (
     <Link className="brand" href="/" aria-label="bPicsX home">
-      {/* eslint-disable-next-line @next/next/no-img-element -- tiny SVG logo, nothing to optimise */}
-      <img src="/logo.svg" alt="" width={size} height={Math.round(size * 1.36)} />
-      <span>bPics<span className="gld">X</span></span>
+      <svg viewBox="27 12 66 93" width={size} height={Math.round(size * 1.41)} style={{ color: '#ec4899' }} aria-hidden="true" focusable="false"><path fill="currentColor" fillRule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z" /></svg>
+      <span>Pics<span className="gld">X</span></span>
     </Link>
   );
 }
@@ -53,7 +51,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link className="hide-s" href="/#how">How it works</Link>
             <Link href="/gallery">Gallery</Link>
             <Link href="/policy">Safety</Link>
-            <a className="btn btn-gold hide-s" href={GET_WALLET_URL}>Get bWalletX</a>
             {/* Filled in by /bwx-connect.js once the connector has loaded. */}
             <span data-bwx-connect data-ways="" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: '' }} />
           </nav>
