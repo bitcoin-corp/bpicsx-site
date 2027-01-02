@@ -1,40 +1,54 @@
 import Link from 'next/link';
 import { GET_WALLET_URL, WALLET_BPICS_URL } from '@/lib/bpics';
 
+/** The family's b. Decoration only. */
+function BigB({ className }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="27 12 66 93" aria-hidden="true" focusable="false"><path fill="currentColor" fillRule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z" /></svg>
+  );
+}
+
 export default function Home() {
   return (
     <>
-      <section className="wrap hero" style={{ borderTop: 0 }}>
-        <div>
-          <p className="eyebrow">bPicsX · built on bWalletX</p>
-          <h1>Pictures made for you. <span>Private by default.</span></h1>
-          <p className="lede">
-            AI pictures and greeting cards made to order, and your own photos minted on Bitcoin. Everything is encrypted
-            to your keys. Nothing goes public unless you choose Reveal. You pay in bitcoin from your bWalletX.
-          </p>
-          <div className="ctas">
-            <a className="btn btn-gold" href={WALLET_BPICS_URL}>Open bPics in bWalletX</a>
-            <Link className="btn btn-ghost" href="/gallery">See the public gallery</Link>
-          </div>
-          <p className="hint">No wallet yet? <a href={GET_WALLET_URL}>Get bWalletX free</a> on the web, phone, desktop or Chrome.</p>
-        </div>
-        <div className="stage" role="img" aria-label="An example greeting card in bWalletX, private and encrypted to its owner, with a Reveal option.">
-          <div className="phone"><div className="scr">
-            <div className="sh"><span>bPics</span><span className="example">Example</span></div>
-            <div className="card-art">
-              <div className="art">
-                <span className="lock">Private</span>
-                <svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#FFE27A" /><stop offset="1" stopColor="#E0A800" /></linearGradient></defs><rect x="24" y="30" width="72" height="60" rx="10" fill="none" stroke="url(#hg)" strokeWidth="6" /><circle cx="46" cy="50" r="7" fill="url(#hg)" /><path d="M30 84l22-22 14 14 10-10 16 18z" fill="url(#hg)" /></svg>
-                <div className="t"><b>Happy birthday, Mum</b><span>Greeting card · made for you</span></div>
-              </div>
-              <div className="meta">
-                <div className="ln"><span>Encrypted to</span><span>your keys</span></div>
-                <div className="ln"><span>Paid from</span><span>your bWalletX</span></div>
-                <div className="ln"><span>Visible to</span><span>only you</span></div>
-              </div>
+      <section className="bh">
+        <BigB className="bh-b" />
+        <div className="bh-in">
+          <div>
+            <h1 aria-label="bPicsX"><BigB /><span>PicsX</span></h1>
+            <p className="bh-line">Make a picture.<br />Keep it yours.</p>
+            <p className="lede">
+              Ask for a picture or a greeting card, or mint your own photos. They&apos;re locked with your keys, and nothing
+              goes public unless you choose Reveal.
+            </p>
+            <div className="ctas">
+              <a className="btn btn-own" href={WALLET_BPICS_URL}>Make a picture</a>
+              <a className="btn btn-ghost" href="#how">How it works</a>
+              <a className="btn btn-gold" href={GET_WALLET_URL}>Get bWalletX</a>
             </div>
-            <div className="reveal"><span>Reveal to make it public</span></div>
-          </div><span className="home" /></div>
+            <p className="hint">You make and pay for pictures inside bWalletX, which is free to get.</p>
+          </div>
+          <div className="bh-art">
+            <BigB className="bh-s" />
+            <div className="pic">
+              <svg viewBox="0 0 392 300" role="img" aria-label="An example birthday card: a cake with three candles.">
+                <rect width="392" height="300" fill="#FBD3E4" />
+                <circle cx="196" cy="128" r="104" fill="#FFF1F6" />
+                <rect y="238" width="392" height="62" fill="#EC4899" />
+                <g fill="#F9A8D0"><circle cx="48" cy="54" r="7" /><circle cx="338" cy="40" r="5" /><circle cx="356" cy="122" r="8" /><circle cx="34" cy="150" r="5" /></g>
+                <g fill="#F5B800"><rect x="70" y="92" width="12" height="5" rx="2" transform="rotate(30 76 94)" /><rect x="312" y="82" width="12" height="5" rx="2" transform="rotate(-35 318 84)" /><rect x="84" y="28" width="12" height="5" rx="2" transform="rotate(-20 90 30)" /><rect x="290" y="186" width="12" height="5" rx="2" transform="rotate(20 296 188)" /></g>
+                <g fill="#EC4899"><rect x="150" y="82" width="10" height="42" rx="3" /><rect x="191" y="74" width="10" height="50" rx="3" /><rect x="232" y="82" width="10" height="42" rx="3" /></g>
+                <g fill="#F5B800"><path d="M155 54c8 11 8 22 0 24c-8-2-8-13 0-24Z" /><path d="M196 46c8 11 8 22 0 24c-8-2-8-13 0-24Z" /><path d="M237 54c8 11 8 22 0 24c-8-2-8-13 0-24Z" /></g>
+                <rect x="126" y="120" width="140" height="52" rx="12" fill="#7A1746" />
+                <path d="M126 132a12 12 0 0 1 12-12h116a12 12 0 0 1 12 12v10c-9 14-20 14-28 0c-9 16-20 16-28 0c-9 14-20 14-28 0c-9 16-20 16-28 0c-9 14-20 14-28 0Z" fill="#FFF" />
+                <rect x="98" y="168" width="196" height="62" rx="12" fill="#9D1F5A" />
+                <path d="M98 180a12 12 0 0 1 12-12h172a12 12 0 0 1 12 12v10c-10 15-23 15-33 0c-10 17-22 17-32 0c-10 15-23 15-33 0c-10 17-22 17-32 0c-10 15-23 15-33 0c-10 17-23 17-33 0Z" fill="#F9A8D0" />
+                <rect x="76" y="228" width="240" height="14" rx="7" fill="#FFF" />
+              </svg>
+              <p className="pic-t">Happy birthday, Mum <span>Example</span></p>
+              <dl><dt>Made for</dt><dd>One person</dd><dt>Who can see it</dt><dd>Only you, until you Reveal it</dd></dl>
+            </div>
+          </div>
         </div>
       </section>
 
