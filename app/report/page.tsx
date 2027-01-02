@@ -12,7 +12,7 @@ export default async function Report({ searchParams }: { searchParams: Promise<{
     <div className="wrap page">
       <p className="eyebrow">bPicsX · report</p>
       <h1>Report <span>a picture.</span></h1>
-      <p className="lede">Tell us what&apos;s wrong. A child-safety report hides the picture at once and sends it to a person. Other reports hide it once several people report it. You don&apos;t need to sign in.</p>
+      <p className="lede">Tell us what&apos;s wrong. You don&apos;t need to sign in. If a child is in immediate danger, call 999.</p>
       <ReportForm initialItem={id} apiBase={API_BASE} />
       <p className="hint">How we handle reports: <Link href="/policy#report">safety policy</Link>.</p>
     </div>
