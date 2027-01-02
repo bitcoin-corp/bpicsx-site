@@ -70,7 +70,7 @@ export default function Home() {
         <div className="wrap">
           <p className="kicker">Safety</p>
           <h2>Sexual content involving anyone under 18 is never allowed.</h2>
-          <p className="sub">Automatic scanning isn&apos;t switched on yet, so this site shows no public pictures. Anybody can report a picture, without signing in.</p>
+          <p className="sub">Automatic scanning isn&apos;t switched on yet, so this site shows no public pictures. If you see something wrong, tell us.</p>
           <div className="ctas" style={{ marginTop: 32 }}>
             <Link className="btn btn-ghost" href="/policy">Read the safety policy</Link>
             <Link className="btn btn-ghost" href="/report">Report a picture</Link>

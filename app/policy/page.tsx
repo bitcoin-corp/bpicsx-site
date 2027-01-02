@@ -29,12 +29,12 @@ export default function Policy() {
 
       <h2 id="report">How to report</h2>
       <ul>
-        <li>Use the <Link href="/report">report form</Link>. You don&apos;t need to sign in.</li>
+        <li>Email <a href="mailto:support@bwalletx.com?subject=Report%20a%20picture">support@bwalletx.com</a>, or see <Link href="/report">how to report a picture</Link>.</li>
         <li>If a child is in immediate danger, call 999. In the UK you can also report child sexual abuse images to the Internet Watch Foundation at <a href="https://report.iwf.org.uk">report.iwf.org.uk</a>.</li>
       </ul>
 
       <h2>What this site does</h2>
-      <p>This site explains bPicsX and takes reports. Minting and paying happen inside your own bWalletX.</p>
+      <p>This site explains bPicsX and how to report a picture. Minting and paying happen inside your own bWalletX.</p>
     </div>
   );
 }

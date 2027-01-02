@@ -49,7 +49,7 @@ export default async function Gallery() {
           ))}
         </div>
       )}
-      <p className="hint">See something wrong? Use Report on the picture, or read the <Link href="/policy">safety policy</Link>.</p>
+      <p className="hint">See something wrong? See <Link href="/report">how to report it</Link>, or read the <Link href="/policy">safety policy</Link>.</p>
     </div>
   );
 }
